@@ -60,3 +60,6 @@ github:ps5-payload-dev/klogsrv
 github:ps5-payload-dev/shsrv
 github:ps5-payload-dev/websrv
 github:seregonwar/zftpd
+github:HSgod/ps5-fpsunlocker-gta6
+github:ZiZc3/VI-Patch
+github:Edigax/PS5-LiteJB
