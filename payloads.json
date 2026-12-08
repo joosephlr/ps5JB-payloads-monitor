@@ -704,15 +704,15 @@
     },
     {
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.14.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.14/ps5upload-13.1.14.elf",
+      "filename": "ps5upload-13.1.15.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.15/ps5upload-13.1.15.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.14/ps5upload-13.1.14.elf",
-      "description": "v13.1.14",
-      "last_update": "2026-12-07",
-      "version": "v13.1.14",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.15/ps5upload-13.1.15.elf",
+      "description": "v13.1.15",
+      "last_update": "2026-12-08",
+      "version": "v13.1.15",
       "category": "Uncategorized",
-      "checksum": "a4191c475f291b91985d7c0c7365cb6dd783bcb06a4098a548b135aeb42ea629",
+      "checksum": "53c1ccb0a0c28436237c6b8daaec66325346063bd3d40244511aed45c1b42ce5",
       "icon_key": "485919645829456ac6e178bbe59b8d1e7956cdcf9a9c016bf5f48a99936ccf8d"
     },
     {
@@ -934,6 +934,45 @@
       "category": "Uncategorized",
       "checksum": "833adfc1f2274c63a0a1f60a274427ef6f1bc97d2077d13cbc8b91e62f0da6bf",
       "icon_key": "800e55be65a02091ad307e44dcc616edba355e4f9ff9ea96042ffa13c8e15263"
+    },
+    {
+      "name": "ps5-fpsunlocker-gta6",
+      "filename": "ViceTuner_v2.1.1.elf",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.1.1/ViceTuner_v2.1.1.elf",
+      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
+      "source_direct": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.1.1/ViceTuner_v2.1.1.elf",
+      "description": "ViceTuner v2.1.1",
+      "last_update": "2026-12-07",
+      "version": "v2.1.1",
+      "category": "Uncategorized",
+      "checksum": "8378200a9e42f173d530dd6a0f5ba1970518712f2a8f32e0c2dc1cb53661e639",
+      "icon_key": "a0073a8d60aaa902c9882f22e5db60388b07f7f840946c34db33814dca6b0c4b"
+    },
+    {
+      "name": "VI-Patch",
+      "filename": "vi-patch.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.5/vi-patch.elf",
+      "source": "https://github.com/ZiZc3/VI-Patch/releases",
+      "source_direct": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.5/vi-patch.elf",
+      "description": "VI-Patch v1.9.5",
+      "last_update": "2026-12-06",
+      "version": "v1.9.5",
+      "category": "Uncategorized",
+      "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
+      "icon_key": "153d9282d7ef475eae3a890c6049432afa230e96623603292ced34c06e7cf131"
+    },
+    {
+      "name": "PS5-LiteJB",
+      "filename": "PS5_LiteJB_v1.0.1.elf",
+      "url": "https://github.com/Edigax/PS5-LiteJB/releases/download/v1.0.1/PS5_LiteJB_v1.0.1.elf",
+      "source": "https://github.com/Edigax/PS5-LiteJB/releases",
+      "source_direct": "https://github.com/Edigax/PS5-LiteJB/releases/download/v1.0.1/PS5_LiteJB_v1.0.1.elf",
+      "description": "v1.0.1",
+      "last_update": "2026-12-07",
+      "version": "v1.0.1",
+      "category": "Uncategorized",
+      "checksum": "5f85bd180c21fe808ba6c0c2315006a93019bdc927f9d977cd45ce3c2ed3db6d",
+      "icon_key": "135b93a290e15a5fcb754ca70bf02a2f993ef026b9174a970242fb9da92940f9"
     }
   ]
 }
