@@ -173,15 +173,15 @@
     },
     {
       "name": "ps5-patchdl",
-      "filename": "patchdl_0.3.14.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.14/patchdl_0.3.14.elf",
+      "filename": "patchdl_0.3.15.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.15/patchdl_0.3.15.elf",
       "source": "https://github.com/knutwurst/ps5-patchdl/releases",
-      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.14/patchdl_0.3.14.elf",
-      "description": "PatchDL 0.3.14",
-      "last_update": "2026-12-09",
-      "version": "v0.3.14",
+      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.15/patchdl_0.3.15.elf",
+      "description": "PatchDL 0.3.15",
+      "last_update": "2026-12-10",
+      "version": "v0.3.15",
       "category": "Uncategorized",
-      "checksum": "9fad5acfb60be984da6f401f559669153102fbb072f7f27de67ebed5161c1f10",
+      "checksum": "c992687dab04802df887213a745aa52035e62f31fa78f99b1b0dda1ac141c8ed",
       "icon_key": "f7106cef58de2cfa2acc8d9ded7f1f47c7ac659d31e32835fb8cd28865327739"
     },
     {
@@ -354,15 +354,15 @@
     },
     {
       "name": "PS5-LiteJB",
-      "filename": "PS5_LiteJB_v1.0.2.elf",
-      "url": "https://github.com/Edigax/PS5-LiteJB/releases/download/v1.0.2/PS5_LiteJB_v1.0.2.elf",
+      "filename": "PS5_LiteJB_v1.0.3.elf",
+      "url": "https://github.com/Edigax/PS5-LiteJB/releases/download/v1.0.3/PS5_LiteJB_v1.0.3.elf",
       "source": "https://github.com/Edigax/PS5-LiteJB/releases",
-      "source_direct": "https://github.com/Edigax/PS5-LiteJB/releases/download/v1.0.2/PS5_LiteJB_v1.0.2.elf",
-      "description": "v1.0.2",
-      "last_update": "2026-12-08",
-      "version": "v1.0.2",
+      "source_direct": "https://github.com/Edigax/PS5-LiteJB/releases/download/v1.0.3/PS5_LiteJB_v1.0.3.elf",
+      "description": "v1.0.3",
+      "last_update": "2026-12-10",
+      "version": "v1.0.3",
       "category": "Uncategorized",
-      "checksum": "ca213ba9c91b85e3db0cc7a7e4779af5738afeede08e2008d22fe5a494fa1bba",
+      "checksum": "b58684ee7e72b81f8da25c0c2ed80276c3f07bfab84722df306085463e48b302",
       "icon_key": "135b93a290e15a5fcb754ca70bf02a2f993ef026b9174a970242fb9da92940f9"
     }
   ]
