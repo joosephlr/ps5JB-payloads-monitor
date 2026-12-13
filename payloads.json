@@ -94,19 +94,6 @@
       "icon_key": "0710969a0b33058ed9e148063be8203c7d93b622c0640b90314d8ecabae0a54f"
     },
     {
-      "name": "NoUpdate",
-      "filename": "NoUpdate.elf",
-      "url": "https://github.com/zerodayofficial/NoUpdate/releases/download/v1.0.0/NoUpdate.elf",
-      "source": "https://github.com/zerodayofficial/NoUpdate/releases",
-      "source_direct": "https://github.com/zerodayofficial/NoUpdate/releases/download/v1.0.0/NoUpdate.elf",
-      "description": "NoUpdate v1.0.0",
-      "last_update": "2026-11-21",
-      "version": "v1.0.0",
-      "category": "Uncategorized",
-      "checksum": "ff2443663899210b5a8aebf1fcac6c953d266f2ae10f2b8521866dce7df9d3cd",
-      "icon_key": "a608a39b8cc09f76b9ddc8896eaf4fa44e394ee225c3dc9d7e9d7a31eaf4698f"
-    },
-    {
       "name": "davinci-core",
       "filename": "Davinci-Core-v1.0.elf",
       "url": "https://github.com/B4ckd0orl/davinci-core/releases/download/v1.0.1/Davinci-Core-v1.0.elf",
@@ -328,15 +315,15 @@
     },
     {
       "name": "ps5-fpsunlocker-gta6",
-      "filename": "ViceTuner_v2.3.0.elf",
-      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.3.0/ViceTuner_v2.3.0.elf",
+      "filename": "ViceTuner_v2.3.1.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.3.1/ViceTuner_v2.3.1.elf",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
-      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.3.0/ViceTuner_v2.3.0.elf",
-      "description": "ViceTuner v2.3.0",
-      "last_update": "2026-12-11",
-      "version": "v2.3.0",
+      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.3.1/ViceTuner_v2.3.1.elf",
+      "description": "ViceTuner v2.3.1",
+      "last_update": "2026-12-13",
+      "version": "v2.3.1",
       "category": "Uncategorized",
-      "checksum": "61e41f3c9a4f1509611fc8e367fc96123b9d77dabb429dfbd9eb797cefe7ac63",
+      "checksum": "3d420197ae7cfdf60c49d12a2f5cd4dc2b1d72d5d42f8cc8d4b0e70d86f78c3f",
       "icon_key": "a0073a8d60aaa902c9882f22e5db60388b07f7f840946c34db33814dca6b0c4b"
     },
     {
