@@ -315,15 +315,15 @@
     },
     {
       "name": "ps5-fpsunlocker-gta6",
-      "filename": "ViceTuner_v2.4.0.elf",
-      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.0/ViceTuner_v2.4.0.elf",
+      "filename": "ViceTuner_v2.4.1.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.1/ViceTuner_v2.4.1.elf",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
-      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.0/ViceTuner_v2.4.0.elf",
-      "description": "ViceTuner v2.4.0",
-      "last_update": "2026-12-16",
-      "version": "v2.4.0",
+      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.1/ViceTuner_v2.4.1.elf",
+      "description": "ViceTuner v2.4.1",
+      "last_update": "2026-12-22",
+      "version": "v2.4.1",
       "category": "Uncategorized",
-      "checksum": "4968bdd65278db03db7699e10f77ea6de38fb7e1fc90ddac34fae17d60ab0a98",
+      "checksum": "18abbee9eb4b72bae6858fa64c327fb18b18f4cfc11ab6a722990c23c3c506f6",
       "icon_key": "a0073a8d60aaa902c9882f22e5db60388b07f7f840946c34db33814dca6b0c4b"
     },
     {
