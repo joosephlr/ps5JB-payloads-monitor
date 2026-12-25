@@ -117,7 +117,7 @@
       "version": "v0.4.1",
       "category": "Uncategorized",
       "checksum": "a6e53f7d6143bb22941ef72d3e808058bf42e5e9f10b48f4f6d78526f9fa4fcf",
-      "icon_key": "9de6c2520b05563fc6763e17bb396d315a25c23d2f89832e5a7cb2d94deadb18"
+      "icon_key": "aab1b0367efc9b22e214d7535700b284a03d9cdd8c3e2194cd61db5d73631be7"
     },
     {
       "name": "y2jb-update-blocker",
@@ -156,7 +156,7 @@
       "version": "v0.8.0",
       "category": "Uncategorized",
       "checksum": "1004116f467bad96c75623f1992317cc55c6196db0cd72830a3a5369fa554852",
-      "icon_key": "090a3060c9b0ac2419c5de653ed03a81f10ed773b4d829cb0c10c8798a56f9a6"
+      "icon_key": "d8705e78ec2448ffabb57da1f1f3a152d0412ff0b54c2b9c3d25c4102d2b08d4"
     },
     {
       "name": "ps5-patchdl",
@@ -286,7 +286,7 @@
       "version": "v1.18",
       "category": "Uncategorized",
       "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
-      "icon_key": "b7415d7cda44ab60e7fa5c882268ac5d497e25141802f79d4504a73a76c1588d"
+      "icon_key": "418554c041c5266e9086249dd6b90be34de94cb4bcbb6e4f369b8e3cbc5c2a66"
     },
     {
       "name": "wfm-7zip-helper.elf",
@@ -315,15 +315,15 @@
     },
     {
       "name": "ps5-fpsunlocker-gta6",
-      "filename": "ViceTuner_v2.4.3.elf",
-      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.3/ViceTuner_v2.4.3.elf",
+      "filename": "ViceTuner_v2.4.3b.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.3b/ViceTuner_v2.4.3b.elf",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
-      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.3/ViceTuner_v2.4.3.elf",
-      "description": "ViceTuner v2.4.3",
+      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.3b/ViceTuner_v2.4.3b.elf",
+      "description": "ViceTuner v2.4.3b",
       "last_update": "2026-12-25",
-      "version": "v2.4.3",
+      "version": "v2.4.3b",
       "category": "Uncategorized",
-      "checksum": "e7cfd703ef79a46252d6184a931cb7ea09fa65ca4f03d6ea2d1c8a5301a9057c",
+      "checksum": "43dc89cad9bed2ff37c02ca76dd924e907d68ba37cc96a91944883f1437354f8",
       "icon_key": "a0073a8d60aaa902c9882f22e5db60388b07f7f840946c34db33814dca6b0c4b"
     },
     {
